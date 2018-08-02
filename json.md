@@ -11,7 +11,7 @@
         "content": {
             "action1Text": "Settings",
             "action1Alignment": "center",
-            "action1Color": "#FF0000",
+            "action1Color": "#2000F0",
             "image1Url": "https://avatars1.githubusercontent.com/u/1579444?s=40&v=4"
         }
     }
