@@ -12,7 +12,7 @@
             "action1Text": "Settings",
             "action1Alignment": "center\",
             "action1Color": "#FF0000\",
-            "image1Url": "https://jira.skunk-works.no/secure/projectavatar?pid=12838&avatarId=13686"
+            "image1Url": "https://avatars1.githubusercontent.com/u/1579444?s=40&v=4"
         }
     }
 ]
