@@ -10,7 +10,7 @@
             "action1": "capture-app://buy-more-storage"
         },
         "content": {
-            "backgroundColor": "#649180",
+            "backgroundColor": "#F49180",
             "titleText": "Capture storage is full!",
             "descriptionText": "You're out of space in Capture, new photos won't be backed up. \nEven more text, to hopefully trigger another line of content!",
             "action1Text": "Buy more storage",
