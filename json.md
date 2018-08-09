@@ -1,4 +1,5 @@
-[
+{
+"messages": [
     {
         "uuid": "91521ad4-4ed6-4d69-bc66-81456e040b87",
         "generation": 14,
@@ -9,7 +10,7 @@
             "action1": "capture-app://buy-more-storage"
         },
         "content": {
-            "backgroundColor": "#441100",
+            "backgroundColor": "#141100",
             "titleText": "Capture storage is full!",
             "descriptionText": "You're out of space in Capture, new photos won't be backed up. \nEven more text, to hopefully trigger another line of content!",
             "action1Text": "Buy more storage",
@@ -20,3 +21,4 @@
         }
     }
 ]
+}
