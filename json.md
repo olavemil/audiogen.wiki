@@ -18,7 +18,7 @@
             "image1Internal": "error",
             "image1ScaleType": "fill",
             "image2Internal": "telenor"
-            "image1ScaleType": "center",
+            "image2ScaleType": "center",
         }
     }
 ]
