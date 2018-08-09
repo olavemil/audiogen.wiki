@@ -14,8 +14,9 @@
             "descriptionText": "You're out of space in Capture, new photos won't be backed up. \nEven more text, to hopefully trigger another line of content!",
             "action1Text": "Buy more storage",
             "action1Alignment": "center",
-            "image1Url": "https://imgs.xkcd.com/comics/lightning_distance.png",
-            "image1ScaleType": "fit"
+            "image1Internal": "telenor",
+            "image1ScaleType": "fill",
+            "image2Internal": "warning"
         }
     }
 ]
