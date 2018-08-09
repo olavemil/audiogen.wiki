@@ -15,9 +15,10 @@
             "descriptionText": "You're out of space in Capture, new photos won't be backed up. \nEven more text, to hopefully trigger another line of content!",
             "action1Text": "Buy more storage",
             "action1Alignment": "center",
-            "image2Internal": "error",
+            "image1Internal": "error",
             "image1ScaleType": "fill",
-            "image1Internal": "telenor"
+            "image2Internal": "telenor"
+            "image1ScaleType": "center",
         }
     }
 ]
