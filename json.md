@@ -2,7 +2,7 @@
 "messages": [
     {
         "uuid": "91521ad4-4ed6-4d69-bc66-81456e040b87",
-        "generation": 14,
+        "generation": 15,
         "type": "card",
         "timestamp": 1533192922,
         "options": {
@@ -10,14 +10,14 @@
             "action1": "capture-app://buy-more-storage"
         },
         "content": {
-            "backgroundColor": "#141100",
+            "backgroundColor": "#649180",
             "titleText": "Capture storage is full!",
             "descriptionText": "You're out of space in Capture, new photos won't be backed up. \nEven more text, to hopefully trigger another line of content!",
             "action1Text": "Buy more storage",
             "action1Alignment": "center",
-            "image1Internal": "telenor",
+            "image1Internal": "error",
             "image1ScaleType": "fill",
-            "image2Internal": "warning"
+            "image2Internal": "telenor"
         }
     }
 ]
