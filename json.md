@@ -17,8 +17,8 @@
             "action1Alignment": "center",
             "image2Internal": "error",
             "image1ScaleType": "fill",
-            "image1Internal": "telenor"
-            "image2ScaleType": "center",
+            "image1Internal": "telenor",
+            "image2ScaleType": "center"
         }
     }
 ]
