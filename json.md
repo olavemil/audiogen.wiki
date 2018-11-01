@@ -17,7 +17,7 @@
         },
         "content": {
             "title_text": "Capture storage is full!",
-            "description_text": "You're out of space in Capture, new photos won't be backed up.",
+            "description_text": "You're out of space in Capture, new photos won't be backed up."
         }
     }
 ]
